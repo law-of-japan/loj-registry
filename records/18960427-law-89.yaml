@@ -1,0 +1,43 @@
+schemaVersion: loj-registry/v1alpha1
+id: 18960427-law-89
+label: 民法（明治二十九年法律第八十九号）
+status: active
+identity:
+  evidence:
+  - source: kanpo
+    locator: 号外1頁 法律第八十九號、別冊の表題
+  verification:
+    state: confirmed
+collection:
+  state: collected
+repository:
+  location: github.com/law-of-japan/18960427-law-89
+  canonicalBranch: main
+sources:
+- id: kanpo
+  kind: promulgation
+  title: 明治二十九年四月二十七日官報號外
+  uri: https://dl.ndl.go.jp/pid/2947124/1/10
+  glyphPreservation: preserved
+  fixed: https://github.com/law-of-japan/18960427-law-89/blob/e9fabf336030e729f6ce0954a3ff7d03ead5bc67/docs/sources/10.jpg SHA-256 3a42171cb874d9d9f79f8b9566c7f1c602e9de0dd91e8f658751e84b236d4229
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第八十九號
+  structured:
+    system: 法律
+    period:
+      raw: 明治二十九年
+      gregorian:
+        from: '1896-01-01'
+        to: '1896-12-31'
+    series:
+      state: regular
+    number: '89'
+  evidence:
+  - source: kanpo
+    locator: 号外1頁 法律番号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
