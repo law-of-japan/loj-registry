@@ -1,0 +1,43 @@
+schemaVersion: loj-registry/v1alpha1
+id: 19500502-law-131
+label: 電波法（昭和二十五年法律第百三十一号）
+status: active
+identity:
+  evidence:
+  - source: kanpo
+    locator: 8コマ 号外第39号1頁 2段目 法律第百三十一号 電波法
+  verification:
+    state: confirmed
+collection:
+  state: collected
+repository:
+  location: github.com/law-of-japan/19500502-law-131
+  canonicalBranch: main
+sources:
+- id: kanpo
+  kind: promulgation
+  title: 官報 昭和25年5月2日 号外第39号 電波法（国立国会図書館デジタルコレクション pid/2963535）
+  uri: https://dl.ndl.go.jp/pid/2963535/1/8
+  glyphPreservation: preserved
+  fixed: github.com/law-of-japan/19500502-law-131 の docs/sources/kanpo-19500502-08.jpg SHA-256 bb7b13a3239006dd5898ac3a5d140e13b2e9178828e93d12ffa16ac90bf19d62
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第百三十一号
+  structured:
+    system: 法律
+    period:
+      raw: 昭和二十五年
+      gregorian:
+        from: '1950-01-01'
+        to: '1950-12-31'
+    series:
+      state: regular
+    number: '131'
+  evidence:
+  - source: kanpo
+    locator: 8コマ 号外第39号1頁 2段目 法律の冒頭
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
