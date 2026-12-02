@@ -1,0 +1,18 @@
+name: Validate
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  registry:
+    uses: law-of-japan/loj-validator/.github/workflows/validate-registry.yml@8950a244d53265cb684a6ccaf80474a31a36ba4a
+    with:
+      validator-ref: 8950a244d53265cb684a6ccaf80474a31a36ba4a
+      registration-space: law-of-japan
+      # The first commit predates LoJ-Change trailers; every later commit is checked.
+      change-base: 26754ec691a4d91eeec4416eea2bde91c6ae5505
