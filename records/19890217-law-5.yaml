@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: 19890217-law-5
+label: 国民の祝日に関する法律の一部を改正する法律（平成元年法律第五号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19890217
+    locator: 2頁 法律第五号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19890217
+  kind: promulgation
+  title: 官報 第31号 平成元年2月17日 2頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/a6f08b6e744a6d3a3b4311dd72cc7d9d80305cd1/docs/sources/kanpo-19890217-2.jpg
+    SHA-256 cd98ff1b7c9e208ba8eaf3e7b232ff6d3189323439083b5dc54fbadc46912ad4
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第五号
+  structured:
+    system: 法律
+    period:
+      raw: 平成元年
+      gregorian:
+        from: '1989-01-08'
+        to: '1989-12-31'
+    series:
+      state: regular
+    number: '5'
+  evidence:
+  - source: src-kanpo-19890217
+    locator: 2頁 法律第五号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
