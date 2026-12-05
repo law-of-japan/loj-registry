@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: 20010622-law-59
+label: 国民の祝日に関する法律及び老人福祉法の一部を改正する法律（平成十三年法律第五十九号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁 法律第五十九号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-20010622
+  kind: promulgation
+  title: 官報 号外第127号 平成13年6月22日 7頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/9b71570cb0d7a4024c1435c21711884ccac33675/docs/sources/kanpo-20010622-7.jpg
+    SHA-256 97b0e845cdb41ee773aaeeddee0a363c28bb654b033b5e97ed32d9b48a82d207
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第五十九号
+  structured:
+    system: 法律
+    period:
+      raw: 平成十三年
+      gregorian:
+        from: '2001-01-01'
+        to: '2001-12-31'
+    series:
+      state: regular
+    number: '59'
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁 法律第五十九号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
