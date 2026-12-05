@@ -17,15 +17,15 @@ sources:
   kind: promulgation
   title: 官報 第17665号 昭和60年12月27日 2頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
   glyphPreservation: preserved
-  fixed: https://github.com/law-of-japan/19480720-law-178/blob/e731ea5ea2395376fa8a9de3431d8bec10d4e157/docs/sources/kanpo-19851227-2.jpg
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/b802a53141661fbc679a65de86942ada2837b780/docs/sources/kanpo-19851227-2.jpg
     SHA-256 553fd9b452d7df7d0d4621646ed60ed73a05f6ba3cbd0b018de0fc1e524986c4
 - id: src-goshomei-s60-103
   kind: promulgation
   title: 国民の祝日に関する法律の一部を改正する法律・御署名原本・昭和六十年・第二巻・法律第一〇三号（国立公文書館 平２６内閣50105100）
   uri: https://www.digital.archives.go.jp/file/4064145
   glyphPreservation: preserved
-  fixed: https://github.com/law-of-japan/19480720-law-178/blob/e731ea5ea2395376fa8a9de3431d8bec10d4e157/docs/sources/goshomei-1985-2.jpg
-    SHA-256 40dfc77d9175abff7113ff7aa9b3226836764eb8da6cd888f26b269327541613; https://github.com/law-of-japan/19480720-law-178/blob/e731ea5ea2395376fa8a9de3431d8bec10d4e157/docs/sources/goshomei-1985-3.jpg
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/b802a53141661fbc679a65de86942ada2837b780/docs/sources/goshomei-1985-2.jpg
+    SHA-256 40dfc77d9175abff7113ff7aa9b3226836764eb8da6cd888f26b269327541613; https://github.com/law-of-japan/19480720-law-178/blob/b802a53141661fbc679a65de86942ada2837b780/docs/sources/goshomei-1985-3.jpg
     SHA-256 d50a170c97f9cb495cbfba52c847c0d11104c1fd2631111a67ed9b8ed6d4ad2b
 numbers:
 - id: n1
