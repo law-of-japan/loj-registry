@@ -1,0 +1,41 @@
+schemaVersion: loj-registry/v1alpha1
+id: 20180620-law-57
+label: 国民の祝日に関する法律の一部を改正する法律（平成三十年法律第五十七号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-20180620
+    locator: 5頁 法律第五十七号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-20180620
+  kind: promulgation
+  title: 官報 号外第132号 平成30年6月20日 5頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20180620/20180620g00132/pdf/20180620g001320005.pdf
+  glyphPreservation: preserved
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/bce5fa2df00139033168bb847c9c36b8e47bd6a6/docs/sources/kanpo-20180620-g132-5.pdf
+    SHA-256 da90fbedae7add8bdc99cbcc4557af42b76afdc13b57eee379e4df0702016441
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第五十七号
+  structured:
+    system: 法律
+    period:
+      raw: 平成三十年
+      gregorian:
+        from: '2018-01-01'
+        to: '2018-12-31'
+    series:
+      state: regular
+    number: '57'
+  evidence:
+  - source: src-kanpo-20180620
+    locator: 5頁 法律第五十七号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
