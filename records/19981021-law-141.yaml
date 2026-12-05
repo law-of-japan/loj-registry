@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: 19981021-law-141
+label: 国民の祝日に関する法律の一部を改正する法律（平成十年法律第百四十一号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19981021
+    locator: 12頁 法律第百四十一号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19981021
+  kind: promulgation
+  title: 官報 号外第216号 平成10年10月21日 12頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/a921b0ad7d7677bc1767c1a4819cd20aeb4ecab1/docs/sources/kanpo-19981021-12.jpg
+    SHA-256 98d17f4d45472c79a037abb2a039612fc18901b574a73e98d0d6730306a0ad3d
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第百四十一号
+  structured:
+    system: 法律
+    period:
+      raw: 平成十年
+      gregorian:
+        from: '1998-01-01'
+        to: '1998-12-31'
+    series:
+      state: regular
+    number: '141'
+  evidence:
+  - source: src-kanpo-19981021
+    locator: 12頁 法律第百四十一号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
