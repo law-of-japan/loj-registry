@@ -1,0 +1,41 @@
+schemaVersion: loj-registry/v1alpha1
+id: m8gga517xr
+label: 天皇の退位等に関する皇室典範特例法の施行期日を定める政令（平成二十九年政令第三百二号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-20171213
+    locator: 1頁 政令第三百二号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-20171213
+  kind: promulgation
+  title: 官報 第7163号 平成29年12月13日 1頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20171213/20171213h07163/pdf/20171213h071630001.pdf
+  glyphPreservation: preserved
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/9e160dcf7b9ea73de649a26ebf6476a8987fb37a/docs/sources/kanpo-20171213-h7163-1.pdf
+    SHA-256 30ff9de8ff7b41d7bba84af7b499aae14594f1ebb17c567404384861def25afe
+numbers:
+- id: n1
+  state: exists
+  raw: 政令第三百二号
+  structured:
+    system: 政令
+    period:
+      raw: 平成二十九年
+      gregorian:
+        from: '2017-01-01'
+        to: '2017-12-31'
+    series:
+      state: regular
+    number: '302'
+  evidence:
+  - source: src-kanpo-20171213
+    locator: 1頁 政令第三百二号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

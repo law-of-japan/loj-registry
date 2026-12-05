@@ -1,0 +1,41 @@
+schemaVersion: loj-registry/v1alpha1
+id: 20170616-law-63
+label: 天皇の退位等に関する皇室典範特例法（平成二十九年法律第六十三号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 35頁 法律第六十三号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-20170616
+  kind: promulgation
+  title: 官報 号外第128号 平成29年6月16日 35頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20170616/20170616g00128/pdf/20170616g001280035.pdf
+  glyphPreservation: preserved
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/9e160dcf7b9ea73de649a26ebf6476a8987fb37a/docs/sources/kanpo-20170616-g128-35.pdf
+    SHA-256 220e290cab8a3fc5633bffe22d481282d8a77c5af696369003db97146c68632c
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第六十三号
+  structured:
+    system: 法律
+    period:
+      raw: 平成二十九年
+      gregorian:
+        from: '2017-01-01'
+        to: '2017-12-31'
+    series:
+      state: regular
+    number: '63'
+  evidence:
+  - source: src-kanpo-20170616
+    locator: 35頁 法律第六十三号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
