@@ -1,0 +1,41 @@
+schemaVersion: loj-registry/v1alpha1
+id: 20050520-law-43
+label: 国民の祝日に関する法律の一部を改正する法律（平成十七年法律第四十三号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-20050520
+    locator: 5頁 法律第四十三号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-20050520
+  kind: promulgation
+  title: 官報 号外第109号 平成17年5月20日 5頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20050520/20050520g00109/pdf/20050520g001090005.pdf
+  glyphPreservation: preserved
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/cb2b9f77ac40f62b5fc11182d10be1e99a716e64/docs/sources/kanpo-20050520-g109-5.pdf
+    SHA-256 90916b20f7d29d87c205faed98dbbaee5092584d6fbcfa34738c99cf3f00c759
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第四十三号
+  structured:
+    system: 法律
+    period:
+      raw: 平成十七年
+      gregorian:
+        from: '2005-01-01'
+        to: '2005-12-31'
+    series:
+      state: regular
+    number: '43'
+  evidence:
+  - source: src-kanpo-20050520
+    locator: 5頁 法律第四十三号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
