@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: 19950308-law-22
+label: 国民の祝日に関する法律の一部を改正する法律（平成七年法律第二十二号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19950308
+    locator: 7頁 法律第二十二号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19950308
+  kind: promulgation
+  title: 官報 号外第42号 平成7年3月8日 7頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/1d252625eed566a94aac4e0620dcd3fd50d26b02/docs/sources/kanpo-19950308-7.jpg
+    SHA-256 4d3f345c6ee4a174c34a68fe8bfbb8e67bd98fc8ae48d5bd582ac18d6cce9ac6
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第二十二号
+  structured:
+    system: 法律
+    period:
+      raw: 平成七年
+      gregorian:
+        from: '1995-01-01'
+        to: '1995-12-31'
+    series:
+      state: regular
+    number: '22'
+  evidence:
+  - source: src-kanpo-19950308
+    locator: 7頁 法律第二十二号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
