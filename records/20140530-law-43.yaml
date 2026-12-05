@@ -1,0 +1,41 @@
+schemaVersion: loj-registry/v1alpha1
+id: 20140530-law-43
+label: 国民の祝日に関する法律の一部を改正する法律（平成二十六年法律第四十三号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-20140530
+    locator: 16頁 法律第四十三号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-20140530
+  kind: promulgation
+  title: 官報 号外第119号 平成26年5月30日 16頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20140530/20140530g00119/pdf/20140530g001190016.pdf
+  glyphPreservation: preserved
+  fixed: https://github.com/law-of-japan/19480720-law-178/blob/3a9701cc6727846801a48dde475fe894ebf283dd/docs/sources/kanpo-20140530-g119-16.pdf
+    SHA-256 7945c175a0f5ebed33b2d9d86cb51cecf6a1633b3af2027cafd5957193abb3ca
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第四十三号
+  structured:
+    system: 法律
+    period:
+      raw: 平成二十六年
+      gregorian:
+        from: '2014-01-01'
+        to: '2014-12-31'
+    series:
+      state: regular
+    number: '43'
+  evidence:
+  - source: src-kanpo-20140530
+    locator: 16頁 法律第四十三号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
