@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: qb53g6p458
+label: 民法、法例、戸籍法及競売法施行期日ノ件（明治三十一年勅令第百二十三号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-18980622
+    locator: 1コマ 二八一頁 勅令欄 公布文・勅令第百二十三號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-18980622
+  kind: promulgation
+  title: 官報 第4492号 明治31年6月22日（国立国会図書館デジタルコレクション pid/2947781）
+  uri: https://dl.ndl.go.jp/pid/2947781/1/1
+  glyphPreservation: preserved
+  fixed: https://dl.ndl.go.jp/api/iiif/2947781/R0000001/full/full/0/default.jpg SHA-256 63ee1036441b8a3e652b3c59fca5b432f60e8e2a3646866027a216c59cbc20fd
+numbers:
+- id: n1
+  state: exists
+  raw: 勅令第百二十三號
+  structured:
+    system: 勅令
+    period:
+      raw: 明治三十一年
+      gregorian:
+        from: '1898-01-01'
+        to: '1898-12-31'
+    series:
+      state: regular
+    number: '123'
+  evidence:
+  - source: src-kanpo-18980622
+    locator: 1コマ 二八一頁 勅令第百二十三號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
