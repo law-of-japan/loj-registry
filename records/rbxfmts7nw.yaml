@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: rbxfmts7nw
+label: 民法第四編第五編（明治三十一年法律第九号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-18980621
+    locator: 10コマ 法律欄 公布文・法律第九號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-18980621
+  kind: promulgation
+  title: 官報 号外 明治31年6月21日（国立国会図書館デジタルコレクション pid/2947780）
+  uri: https://dl.ndl.go.jp/pid/2947780/1/10
+  glyphPreservation: preserved
+  fixed: https://dl.ndl.go.jp/api/iiif/2947780/R0000010/full/full/0/default.jpg SHA-256 2f6f3ae03e8081ec252d928cf12e6b78c1749f41471ee91322745050cbd95363
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第九號
+  structured:
+    system: 法律
+    period:
+      raw: 明治三十一年
+      gregorian:
+        from: '1898-01-01'
+        to: '1898-12-31'
+    series:
+      state: regular
+    number: '9'
+  evidence:
+  - source: src-kanpo-18980621
+    locator: 10コマ 法律第九號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
