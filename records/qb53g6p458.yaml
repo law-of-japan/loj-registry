@@ -16,7 +16,8 @@ sources:
   title: 官報 第4492号 明治31年6月22日（国立国会図書館デジタルコレクション pid/2947781）
   uri: https://dl.ndl.go.jp/pid/2947781/1/1
   glyphPreservation: preserved
-  fixed: https://dl.ndl.go.jp/api/iiif/2947781/R0000001/full/full/0/default.jpg SHA-256 63ee1036441b8a3e652b3c59fca5b432f60e8e2a3646866027a216c59cbc20fd
+  fixed: https://github.com/law-of-japan/18960427-law-89/blob/2d2c759453f5648e1ca53ffcc54076822fe81238/docs/sources/kanpo-18980622-1.jpg
+    SHA-256 63ee1036441b8a3e652b3c59fca5b432f60e8e2a3646866027a216c59cbc20fd
 numbers:
 - id: n1
   state: exists
