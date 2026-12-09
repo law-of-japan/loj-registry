@@ -16,7 +16,8 @@ sources:
   title: 官報 号外 明治31年6月21日（国立国会図書館デジタルコレクション pid/2947780）
   uri: https://dl.ndl.go.jp/pid/2947780/1/10
   glyphPreservation: preserved
-  fixed: https://dl.ndl.go.jp/api/iiif/2947780/R0000010/full/full/0/default.jpg SHA-256 2f6f3ae03e8081ec252d928cf12e6b78c1749f41471ee91322745050cbd95363
+  fixed: https://github.com/law-of-japan/18960427-law-89/blob/1cef45a567e7e030a14db04ed3105d2818e39add/docs/sources/kanpo-18980621-10.jpg
+    SHA-256 2f6f3ae03e8081ec252d928cf12e6b78c1749f41471ee91322745050cbd95363
 numbers:
 - id: n1
   state: exists
