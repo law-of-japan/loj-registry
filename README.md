@@ -2,11 +2,12 @@
 
 law-of-japanで扱う法令を登録する公開台帳です。法令ごとに1件のRecord（`records/<Record ID>.yaml`）を置き、題名・法令番号・確認に使った資料と、本文を収録したリポジトリの所在を記録します。各リポジトリの法令は、ほかの法令をこのRecord IDで指します。
 
-## 本文を収録した法令（7件）
+## 本文を収録した法令（8件）
 
 | 法令 | Record | 本文のリポジトリ |
 |---|---|---|
 | 民法（明治二十九年法律第八十九号） | [18960427-law-89](records/18960427-law-89.yaml) | [18960427-law-89](https://github.com/law-of-japan/18960427-law-89) |
+| 民法第四編第五編（明治三十一年法律第九号） | [rbxfmts7nw](records/rbxfmts7nw.yaml) | [rbxfmts7nw](https://github.com/law-of-japan/rbxfmts7nw) |
 | 労働省設置法（昭和二十二年法律第九十七号） | [19470831-law-97](records/19470831-law-97.yaml) | [19470831-law-97](https://github.com/law-of-japan/19470831-law-97) |
 | 国民の祝日に関する法律（昭和二十三年法律第百七十八号） | [19480720-law-178](records/19480720-law-178.yaml) | [19480720-law-178](https://github.com/law-of-japan/19480720-law-178) |
 | 鉱山保安法（昭和二十四年法律第七十号） | [19490516-law-70](records/19490516-law-70.yaml) | [19490516-law-70](https://github.com/law-of-japan/19490516-law-70) |
@@ -14,13 +15,12 @@ law-of-japanで扱う法令を登録する公開台帳です。法令ごとに1�
 | 国民の祝日に関する法律の一部を改正する法律（昭和四十一年法律第八十六号） | [19660625-act-86](records/19660625-act-86.yaml) | [19660625-act-86](https://github.com/law-of-japan/19660625-act-86) |
 | 国民の祝日に関する法律の一部を改正する法律（昭和四十八年法律第十号） | [19730412-act-10](records/19730412-act-10.yaml) | [19730412-act-10](https://github.com/law-of-japan/19730412-act-10) |
 
-## 登録だけの法令（15件）
+## 登録だけの法令（14件）
 
 本文はまだ収録していません。収録した法令が、施行期日の根拠や改正の関係として指すため、登録しています。
 
 | 法令 | Record |
 |---|---|
-| 民法第四編第五編（明治三十一年法律第九号） | [rbxfmts7nw](records/rbxfmts7nw.yaml) |
 | 民法、法例、戸籍法及競売法施行期日ノ件（明治三十一年勅令第百二十三号） | [qb53g6p458](records/qb53g6p458.yaml) |
 | 労働省設置法の施行期日を定める政令（昭和二十二年政令第百六十九号） | [89d498yftm](records/89d498yftm.yaml) |
 | 鉱山保安法の施行に関する政令（昭和二十四年政令第二百九十三号） | [eekjt6vwkv](records/eekjt6vwkv.yaml) |

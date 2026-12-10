@@ -9,7 +9,10 @@ identity:
   verification:
     state: confirmed
 collection:
-  state: notCollected
+  state: collected
+repository:
+  location: github.com/law-of-japan/rbxfmts7nw
+  canonicalBranch: main
 sources:
 - id: src-kanpo-18980621
   kind: promulgation
