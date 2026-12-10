@@ -1,0 +1,45 @@
+schemaVersion: loj-registry/v1alpha1
+id: yv56z0jf36
+label: 刑法（明治十三年太政官布告第三十六号）
+status: active
+identity:
+  evidence:
+  - source: src-hourei-zensho-m13
+    locator: 80コマ左頁 一〇一頁 太政官布告 第三十六號 布告文「刑法別册ノ通改定候條此旨布告候事」
+  verification:
+    state: confirmed
+collection:
+  state: collected
+repository:
+  location: github.com/law-of-japan/yv56z0jf36
+  canonicalBranch: main
+sources:
+- id: src-hourei-zensho-m13
+  kind: other
+  title: 『法令全書』明治十三年（内閣官報局）国立国会図書館デジタルコレクション 資料ID 787960
+  uri: https://dl.ndl.go.jp/pid/787960/1/80
+  glyphPreservation: preserved
+  fixed: sha256:9536b24f4bbebfad78b5083515825c9fd4dc4b7c09e7821641cd6094079db68a image/jpeg 80コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 第三十六號
+  structured:
+    system: 布告
+    period:
+      raw: 明治十三年
+      gregorian:
+        from: '1880-01-01'
+        to: '1880-12-31'
+    issuer:
+    - 太政官
+    series:
+      state: regular
+    number: '36'
+  evidence:
+  - source: src-hourei-zensho-m13
+    locator: 80コマ左頁 一〇一頁 太政官布告欄 見出し「第三十六號」
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

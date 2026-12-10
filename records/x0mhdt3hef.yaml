@@ -1,0 +1,42 @@
+schemaVersion: loj-registry/v1alpha1
+id: x0mhdt3hef
+label: 刑法治罪法施行期日ノ件（明治十四年太政官布告第三十六号）
+status: active
+identity:
+  evidence:
+  - source: src-hourei-zensho-m14
+    locator: 38コマ左頁 一五頁 太政官布告 第三十六號 布告文「刑法治罪法來明治十五年一月一日ヨリ施行候條此旨布告候事」
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-hourei-zensho-m14
+  kind: other
+  title: 『法令全書』明治十四年（内閣官報局）国立国会図書館デジタルコレクション 資料ID 787961
+  uri: https://dl.ndl.go.jp/pid/787961/1/38
+  glyphPreservation: preserved
+  fixed: sha256:8436fabfa6cdc6fc6416956fd03ccc5875bcd93600b73a8be95cc2640088e51f image/jpeg 38コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 第三十六號
+  structured:
+    system: 布告
+    period:
+      raw: 明治十四年
+      gregorian:
+        from: '1881-01-01'
+        to: '1881-12-31'
+    issuer:
+    - 太政官
+    series:
+      state: regular
+    number: '36'
+  evidence:
+  - source: src-hourei-zensho-m14
+    locator: 38コマ左頁 一五頁 太政官布告欄 見出し「第三十六號」
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
