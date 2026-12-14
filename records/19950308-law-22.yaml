@@ -9,7 +9,7 @@ identity:
   verification:
     state: confirmed
 collection:
-  state: notCollected
+  state: collected
 sources:
 - id: src-kanpo-19950308
   kind: promulgation
@@ -38,3 +38,6 @@ numbers:
     state: confirmed
   decision: adopted
 externalIds: []
+repository:
+  location: github.com/law-of-japan/19950308-law-22
+  canonicalBranch: main
