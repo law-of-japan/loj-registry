@@ -9,7 +9,7 @@ identity:
   verification:
     state: confirmed
 collection:
-  state: notCollected
+  state: collected
 sources:
 - id: src-kanpo-20010622
   kind: promulgation
@@ -38,3 +38,6 @@ numbers:
     state: confirmed
   decision: adopted
 externalIds: []
+repository:
+  location: github.com/law-of-japan/20010622-law-59
+  canonicalBranch: main

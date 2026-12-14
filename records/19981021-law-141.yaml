@@ -9,7 +9,7 @@ identity:
   verification:
     state: confirmed
 collection:
-  state: notCollected
+  state: collected
 sources:
 - id: src-kanpo-19981021
   kind: promulgation
@@ -38,3 +38,6 @@ numbers:
     state: confirmed
   decision: adopted
 externalIds: []
+repository:
+  location: github.com/law-of-japan/19981021-law-141
+  canonicalBranch: main

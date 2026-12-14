@@ -9,7 +9,7 @@ identity:
   verification:
     state: confirmed
 collection:
-  state: notCollected
+  state: collected
 sources:
 - id: src-kanpo-20050520
   kind: promulgation
@@ -39,3 +39,6 @@ numbers:
     state: confirmed
   decision: adopted
 externalIds: []
+repository:
+  location: github.com/law-of-japan/20050520-law-43
+  canonicalBranch: main

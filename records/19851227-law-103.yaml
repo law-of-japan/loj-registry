@@ -11,7 +11,7 @@ identity:
   verification:
     state: confirmed
 collection:
-  state: notCollected
+  state: collected
 sources:
 - id: src-kanpo-19851227
   kind: promulgation
@@ -50,3 +50,6 @@ numbers:
     state: confirmed
   decision: adopted
 externalIds: []
+repository:
+  location: github.com/law-of-japan/19851227-law-103
+  canonicalBranch: main
