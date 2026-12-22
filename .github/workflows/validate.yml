@@ -10,9 +10,12 @@ permissions:
 
 jobs:
   registry:
-    uses: law-of-japan/loj-validator/.github/workflows/validate-registry.yml@8950a244d53265cb684a6ccaf80474a31a36ba4a
+    uses: law-of-japan/loj-validator/.github/workflows/validate-registry.yml@47590051709d46c610f82cefe06d828f44e680e5
     with:
-      validator-ref: 8950a244d53265cb684a6ccaf80474a31a36ba4a
+      validator-ref: 47590051709d46c610f82cefe06d828f44e680e5
       registration-space: law-of-japan
       # The first commit predates LoJ-Change trailers; every later commit is checked.
       change-base: 26754ec691a4d91eeec4416eea2bde91c6ae5505
+      # The released Linux x86_64 binary; update these with both SHAs above.
+      validator-version: 0.1.2
+      validator-sha256: 094beee99824404361716c323dfa522afab840dab34747866e369bf13ae371dd
