@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: w3w5gbrkab
+label: 総理府設置法の制定等に伴う関係法令の整理等に関する法律（昭和二十四年法律第百三十四号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19490531
+    locator: 16コマ 12頁 法律第百三十四号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19490531
+  kind: promulgation
+  title: 官報 号外第56号 昭和24年5月31日（国立国会図書館デジタルコレクション pid/2963253）
+  uri: https://dl.ndl.go.jp/pid/2963253/1/16
+  glyphPreservation: preserved
+  fixed: sha256:c64414a72c73b0ad720731bad2df07584b3d73925a06827b18d339ef66266952 image/jpeg 10コマ; sha256:8de5d147e59660d573beccc76434e86c7a662f269cc64bebc4a79fdf17adee7f image/jpeg 16コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第百三十四号
+  structured:
+    system: 法律
+    period:
+      raw: 昭和二十四年
+      gregorian:
+        from: '1949-01-01'
+        to: '1949-12-31'
+    series:
+      state: regular
+    number: '134'
+  evidence:
+  - source: src-kanpo-19490531
+    locator: 16コマ 12頁 法律第百三十四号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

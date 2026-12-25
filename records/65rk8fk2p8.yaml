@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: 65rk8fk2p8
+label: 皇室典範等の一部を改正する法律（令和八年法律第六十六号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-20260724
+    locator: 8頁 法律第六十六号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-20260724
+  kind: promulgation
+  title: 官報 号外第164号 令和8年7月24日 8頁（内閣府の官報発行サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20260724/20260724g00164/pdf/20260724g001640008.pdf
+  glyphPreservation: preserved
+  fixed: sha256:7520c547c941f601fbfb9bf143ef4cfd306b5cbec9258ddafd42d2765e5be553 application/pdf 8頁
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第六十六号
+  structured:
+    system: 法律
+    period:
+      raw: 令和八年
+      gregorian:
+        from: '2026-01-01'
+        to: '2026-12-31'
+    series:
+      state: regular
+    number: '66'
+  evidence:
+  - source: src-kanpo-20260724
+    locator: 8頁 法律第六十六号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
