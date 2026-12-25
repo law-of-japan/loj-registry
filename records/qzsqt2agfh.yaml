@@ -1,0 +1,52 @@
+schemaVersion: loj-registry/v1alpha1
+id: qzsqt2agfh
+label: 皇室典範（昭和二十二年法律第三号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19470116
+    locator: 1コマ 61頁 法律欄 法律第三号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19470116
+  kind: promulgation
+  title: 官報 第6000号 昭和22年1月16日（国立国会図書館デジタルコレクション pid/2962514）
+  uri: https://dl.ndl.go.jp/pid/2962514/1/1
+  glyphPreservation: preserved
+  fixed: sha256:1ff11f002a4e2755de3fedf1c23368b6284f344c6a9188c5ed1237e7bdcb04d3 image/jpeg 1コマ
+- id: src-egov
+  kind: egov
+  title: e-Gov法令検索 皇室典範（2026年12月25日取得）
+  uri: https://laws.e-gov.go.jp/law/322AC0000000003
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第三号
+  structured:
+    system: 法律
+    period:
+      raw: 昭和二十二年
+      gregorian:
+        from: '1947-01-01'
+        to: '1947-12-31'
+    series:
+      state: regular
+    number: '3'
+  evidence:
+  - source: src-kanpo-19470116
+    locator: 1コマ 61頁 法律欄 法律第三号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds:
+- issuer: egov
+  kind: law
+  value: 322AC0000000003
+  evidence:
+  - source: src-egov
+    locator: 法令ID、法令番号（昭和二十二年法律第三号）、題名
+  verification:
+    state: confirmed
