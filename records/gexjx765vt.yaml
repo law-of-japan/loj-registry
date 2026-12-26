@@ -1,0 +1,42 @@
+schemaVersion: loj-registry/v1alpha1
+id: gexjx765vt
+label: 大日本帝国憲法（明治二十二年二月十一日公布）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-18890211-4
+    locator: 4コマ 1頁 上諭、公布の日付
+  - source: src-kanpo-18890211-5
+    locator: 5コマ 2頁 題名
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+repository:
+  location: github.com/law-of-japan/gexjx765vt
+  canonicalBranch: main
+sources:
+- id: src-kanpo-18890211-4
+  kind: promulgation
+  title: 官報 号外 明治22年2月11日（国立国会図書館デジタルコレクション pid/2944926）4コマ
+  uri: https://dl.ndl.go.jp/pid/2944926/1/4
+  glyphPreservation: preserved
+  fixed: sha256:db58bf1bf7827b30b19313d94f3b639ca52ac31fc1e191ae039f9c95b84cdbfc image/jpeg 4コマ
+- id: src-kanpo-18890211-5
+  kind: promulgation
+  title: 官報 号外 明治22年2月11日（国立国会図書館デジタルコレクション pid/2944926）5コマ
+  uri: https://dl.ndl.go.jp/pid/2944926/1/5
+  glyphPreservation: preserved
+  fixed: sha256:3eadce354ea3099b3f7c469d7f583e8ef46ac8c029b3e61acbf7158b98ea37ab image/jpeg 5コマ
+numbers:
+- id: n1
+  state: nonexistent
+  evidence:
+  - source: src-kanpo-18890211-4
+    locator: 4コマ 1頁 上諭（法令番号の記載がない）
+  - source: src-kanpo-18890211-5
+    locator: 5コマ 2頁 題名（法令番号の記載がない）
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
