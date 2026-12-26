@@ -2,13 +2,14 @@
 
 law-of-japanで扱う法令を登録する公開台帳です。法令ごとに1件のRecord（`records/<Record ID>.yaml`）を置き、題名・法令番号・確認に使った資料と、本文を収録したリポジトリの所在を記録します。各リポジトリの法令は、ほかの法令をこのRecord IDで指します。
 
-## 本文を収録した法令（19件）
+## 本文を収録した法令（20件）
 
 | 法令 | Record | 本文のリポジトリ |
 |---|---|---|
 | 刑法（明治十三年太政官布告第三十六号） | [yv56z0jf36](records/yv56z0jf36.yaml) | [yv56z0jf36](https://github.com/law-of-japan/yv56z0jf36) |
 | 民法（明治二十九年法律第八十九号） | [18960427-law-89](records/18960427-law-89.yaml) | [18960427-law-89](https://github.com/law-of-japan/18960427-law-89) |
 | 民法第四編第五編（明治三十一年法律第九号） | [rbxfmts7nw](records/rbxfmts7nw.yaml) | [rbxfmts7nw](https://github.com/law-of-japan/rbxfmts7nw) |
+| 日本国憲法（昭和二十一年十一月三日公布） | [19461103-constitution](records/19461103-constitution.yaml) | [19461103-constitution](https://github.com/law-of-japan/19461103-constitution) |
 | 皇室典範（昭和二十二年法律第三号） | [qzsqt2agfh](records/qzsqt2agfh.yaml) | [qzsqt2agfh](https://github.com/law-of-japan/qzsqt2agfh) |
 | 労働省設置法（昭和二十二年法律第九十七号） | [19470831-law-97](records/19470831-law-97.yaml) | [19470831-law-97](https://github.com/law-of-japan/19470831-law-97) |
 | 国民の祝日に関する法律（昭和二十三年法律第百七十八号） | [19480720-law-178](records/19480720-law-178.yaml) | [19480720-law-178](https://github.com/law-of-japan/19480720-law-178) |
@@ -26,7 +27,7 @@ law-of-japanで扱う法令を登録する公開台帳です。法令ごとに1�
 | 天皇の退位等に関する皇室典範特例法（平成二十九年法律第六十三号） | [20170616-law-63](records/20170616-law-63.yaml) | [20170616-law-63](https://github.com/law-of-japan/20170616-law-63) |
 | 国民の祝日に関する法律の一部を改正する法律（平成三十年法律第五十七号） | [20180620-law-57](records/20180620-law-57.yaml) | [20180620-law-57](https://github.com/law-of-japan/20180620-law-57) |
 
-## 登録だけの法令（10件）
+## 登録だけの法令（9件）
 
 本文はまだ収録していません。収録した法令が施行期日の根拠や改正の関係として指すため、またはこれから収録するため、登録しています。
 
@@ -40,7 +41,6 @@ law-of-japanで扱う法令を登録する公開台帳です。法令ごとに1�
 | 天皇の退位等に関する皇室典範特例法の施行期日を定める政令（平成二十九年政令第三百二号） | [m8gga517xr](records/m8gga517xr.yaml) |
 | 総理府設置法の制定等に伴う関係法令の整理等に関する法律（昭和二十四年法律第百三十四号） | [w3w5gbrkab](records/w3w5gbrkab.yaml) |
 | 皇室典範等の一部を改正する法律（令和八年法律第六十六号） | [65rk8fk2p8](records/65rk8fk2p8.yaml) |
-| 日本国憲法（昭和二十一年十一月三日公布） | [19461103-constitution](records/19461103-constitution.yaml) |
 | 大日本帝国憲法（明治二十二年二月十一日公布） | [gexjx765vt](records/gexjx765vt.yaml) |
 
 ## 台帳の扱い

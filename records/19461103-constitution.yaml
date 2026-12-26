@@ -11,7 +11,7 @@ identity:
   verification:
     state: confirmed
 collection:
-  state: notCollected
+  state: collected
 repository:
   location: github.com/law-of-japan/19461103-constitution
   canonicalBranch: main
