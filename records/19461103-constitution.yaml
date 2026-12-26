@@ -1,0 +1,54 @@
+schemaVersion: loj-registry/v1alpha1
+id: 19461103-constitution
+label: 日本国憲法（昭和二十一年十一月三日公布）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19461103-2
+    locator: 2コマ 1頁 上諭、公布の日付
+  - source: src-kanpo-19461103-3
+    locator: 3コマ 2頁 題名
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+repository:
+  location: github.com/law-of-japan/19461103-constitution
+  canonicalBranch: main
+sources:
+- id: src-kanpo-19461103-2
+  kind: promulgation
+  title: 官報 号外 昭和21年11月3日（国立国会図書館デジタルコレクション pid/2962456）2コマ
+  uri: https://dl.ndl.go.jp/pid/2962456/1/2
+  glyphPreservation: preserved
+  fixed: sha256:123e37df66c8bf1dd0cbb94423bef86a6b40865a11438e2b91b3b341edcc048d image/jpeg 2コマ
+- id: src-kanpo-19461103-3
+  kind: promulgation
+  title: 官報 号外 昭和21年11月3日（国立国会図書館デジタルコレクション pid/2962456）3コマ
+  uri: https://dl.ndl.go.jp/pid/2962456/1/3
+  glyphPreservation: preserved
+  fixed: sha256:34d5a6c6fea1dc420b4c9c44617069abb6dc5f5f0c01eab61595bf266883e4d5 image/jpeg 3コマ
+- id: src-egov
+  kind: egov
+  title: e-Gov法令検索 日本国憲法（2026年12月26日取得）
+  uri: https://laws.e-gov.go.jp/law/321CONSTITUTION
+numbers:
+- id: n1
+  state: nonexistent
+  evidence:
+  - source: src-kanpo-19461103-2
+    locator: 2コマ 1頁 上諭（法令番号の記載がない）
+  - source: src-kanpo-19461103-3
+    locator: 3コマ 2頁 題名（法令番号の記載がない）
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds:
+- issuer: egov
+  kind: law
+  value: 321CONSTITUTION
+  evidence:
+  - source: src-egov
+    locator: 法令ID、公布日（1946年11月3日）、題名
+  verification:
+    state: confirmed
