@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: k8np8s0k84
+label: 外国人土地法施行期日ノ件（大正十五年勅令第三百三十二号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19261103
+    locator: 1コマ 勅令欄 勅令第三百三十二號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19261103
+  kind: promulgation
+  title: 官報 第4259号 大正15年11月3日（国立国会図書館デジタルコレクション pid/2956409）
+  uri: https://dl.ndl.go.jp/pid/2956409/1/1
+  glyphPreservation: preserved
+  fixed: sha256:a7dcb1b3e9f0c9e38b4a7ba129fa2219372e49c77fbcf78664b15d660aeab4a5 image/jpeg 1コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 勅令第三百三十二號
+  structured:
+    system: 勅令
+    period:
+      raw: 大正十五年
+      gregorian:
+        from: '1926-01-01'
+        to: '1926-12-31'
+    series:
+      state: regular
+    number: '332'
+  evidence:
+  - source: src-kanpo-19261103
+    locator: 1コマ 勅令欄 勅令第三百三十二號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: 48zgvrd57z
+label: 昭和十七年法律第七号民法中改正法律施行期日ノ件（昭和十七年勅令第九十三号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19420218
+    locator: 5コマ 四三七頁 勅令欄 勅令第九十三號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19420218
+  kind: promulgation
+  title: 官報 第4531号 昭和17年2月18日（国立国会図書館デジタルコレクション pid/2961033）
+  uri: https://dl.ndl.go.jp/pid/2961033/1/5
+  glyphPreservation: preserved
+  fixed: sha256:ed9c93fef59736867936827b099d3c543b0608d8f08463593cc8cfe97ad0da2e image/jpeg 5コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 勅令第九十三號
+  structured:
+    system: 勅令
+    period:
+      raw: 昭和十七年
+      gregorian:
+        from: '1942-01-01'
+        to: '1942-12-31'
+    series:
+      state: regular
+    number: '93'
+  evidence:
+  - source: src-kanpo-19420218
+    locator: 5コマ 四三七頁 勅令欄 勅令第九十三號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

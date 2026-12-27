@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: 1kvzzb4ns8
+label: 民法中改正法律（昭和十六年法律第二十一号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19410303
+    locator: 4コマ 七〇頁 法律第二十一號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19410303
+  kind: promulgation
+  title: 官報 第4244号 昭和16年3月3日（国立国会図書館デジタルコレクション pid/2960742）
+  uri: https://dl.ndl.go.jp/pid/2960742/1/4
+  glyphPreservation: preserved
+  fixed: sha256:f8abd26df4777bf4b4257a3be29ff0c0ef38a5c1884c83fd7b0525a995f9cee3 image/jpeg 4コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第二十一號
+  structured:
+    system: 法律
+    period:
+      raw: 昭和十六年
+      gregorian:
+        from: '1941-01-01'
+        to: '1941-12-31'
+    series:
+      state: regular
+    number: '21'
+  evidence:
+  - source: src-kanpo-19410303
+    locator: 4コマ 七〇頁 法律第二十一號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

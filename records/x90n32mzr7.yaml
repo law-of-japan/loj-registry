@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: x90n32mzr7
+label: 民法中改正法律（昭和十三年法律第十八号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19380322
+    locator: 1コマ 六三三頁 法律第十八號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19380322
+  kind: promulgation
+  title: 官報 第3362号 昭和13年3月22日（国立国会図書館デジタルコレクション pid/2959851）
+  uri: https://dl.ndl.go.jp/pid/2959851/1/1
+  glyphPreservation: preserved
+  fixed: sha256:13f02957bc85426d95f8f8b6d25d854734be25b327e37cea772f3035dff5223d image/jpeg 1コマ; sha256:a07b41972af7bf820e406404888c0cc209ce911d94b9d805f114727118ed1bd8 image/jpeg 2コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第十八號
+  structured:
+    system: 法律
+    period:
+      raw: 昭和十三年
+      gregorian:
+        from: '1938-01-01'
+        to: '1938-12-31'
+    series:
+      state: regular
+    number: '18'
+  evidence:
+  - source: src-kanpo-19380322
+    locator: 1コマ 六三三頁 法律第十八號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

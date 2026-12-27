@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: wrjkcqbvce
+label: 精神衛生法（昭和二十五年法律第百二十三号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19500501
+    locator: 10コマ 4頁 法律第百二十三号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19500501
+  kind: promulgation
+  title: 官報 号外第37号 昭和25年5月1日（国立国会図書館デジタルコレクション pid/2963534）
+  uri: https://dl.ndl.go.jp/pid/2963534/1/10
+  glyphPreservation: preserved
+  fixed: sha256:cf462ef12211ffb99702e2e4026d3d77151c450e4f7a13e9b344a4d33a162f2b image/jpeg 10コマ; sha256:7c1f5f8593e805133731cbdc2c1c4f4ebf7306a1ec9255fc7166e59d572c6096 image/jpeg 11コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第百二十三号
+  structured:
+    system: 法律
+    period:
+      raw: 昭和二十五年
+      gregorian:
+        from: '1950-01-01'
+        to: '1950-12-31'
+    series:
+      state: regular
+    number: '123'
+  evidence:
+  - source: src-kanpo-19500501
+    locator: 10コマ 4頁 法律第百二十三号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

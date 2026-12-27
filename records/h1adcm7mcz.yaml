@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: h1adcm7mcz
+label: 裁判所法の一部を改正する等の法律（昭和二十三年法律第二百六十号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19481221
+    locator: 1コマ 201頁 法律第二百六十号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19481221
+  kind: promulgation
+  title: 官報 第6582号 昭和23年12月21日（国立国会図書館デジタルコレクション pid/2963120）
+  uri: https://dl.ndl.go.jp/pid/2963120/1/1
+  glyphPreservation: preserved
+  fixed: sha256:bf84a48036cb9267840f367562a9a624f64d19507e1ecb454f3774b2974f66af image/jpeg 1コマ; sha256:5f4d1c1f66735da2816e89781888b3acda9b0ee7f35b4d18fac8e4b96240de50 image/jpeg 2コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第二百六十号
+  structured:
+    system: 法律
+    period:
+      raw: 昭和二十三年
+      gregorian:
+        from: '1948-01-01'
+        to: '1948-12-31'
+    series:
+      state: regular
+    number: '260'
+  evidence:
+  - source: src-kanpo-19481221
+    locator: 1コマ 201頁 法律第二百六十号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

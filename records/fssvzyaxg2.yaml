@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: fssvzyaxg2
+label: 民法中改正法律（明治三十四年法律第三十六号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19010413
+    locator: 5コマ 二八〇頁 法律第三十六號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19010413
+  kind: promulgation
+  title: 官報 第5330号 明治34年4月13日（国立国会図書館デジタルコレクション pid/2948627）
+  uri: https://dl.ndl.go.jp/pid/2948627/1/5
+  glyphPreservation: preserved
+  fixed: sha256:affa6f97e1173210d4074fe4f465bedc43c4ec564826b21b1e8cada5bcde580b image/jpeg 5コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第三十六號
+  structured:
+    system: 法律
+    period:
+      raw: 明治三十四年
+      gregorian:
+        from: '1901-01-01'
+        to: '1901-12-31'
+    series:
+      state: regular
+    number: '36'
+  evidence:
+  - source: src-kanpo-19010413
+    locator: 5コマ 二八〇頁 法律第三十六號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

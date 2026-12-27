@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: 8r3b1xn1bx
+label: 民法中改正法律（昭和十七年法律第七号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19420212
+    locator: 2コマ 二五四頁 法律第七號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19420212
+  kind: promulgation
+  title: 官報 第4526号 昭和17年2月12日（国立国会図書館デジタルコレクション pid/2961028）
+  uri: https://dl.ndl.go.jp/pid/2961028/1/2
+  glyphPreservation: preserved
+  fixed: sha256:2598e5b71e9012ac5eefac2b5b37546e7466df93965bca17f370f508cb800a9e image/jpeg 2コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第七號
+  structured:
+    system: 法律
+    period:
+      raw: 昭和十七年
+      gregorian:
+        from: '1942-01-01'
+        to: '1942-12-31'
+    series:
+      state: regular
+    number: '7'
+  evidence:
+  - source: src-kanpo-19420212
+    locator: 2コマ 二五四頁 法律第七號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

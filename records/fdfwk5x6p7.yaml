@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: fdfwk5x6p7
+label: 民法の一部を改正する法律（昭和二十二年法律第二百二十二号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19471222
+    locator: 1コマ 229頁 法律第二百二十二号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19471222
+  kind: promulgation
+  title: 官報 第6283号 昭和22年12月22日（国立国会図書館デジタルコレクション pid/2962808）
+  uri: https://dl.ndl.go.jp/pid/2962808/1/1
+  glyphPreservation: preserved
+  fixed: sha256:aa92bf16bcba2e52e0111a17d2d94efce0c6d5bb3440682408a767150b0b8ddf image/jpeg 1コマ; sha256:638115cc25b9d691d57a1e7a0c4d77333cdf804611f057d86a494bdb74ff3cff image/jpeg 2コマ; sha256:038e17445b636ab4e657500fa8639eeb30071ba2fe497ae740869e56bcde6bc4 image/jpeg 3コマ; sha256:b110c14647ef073d76dca592886cfa52a5473a713b4711f550bde330cc092c64 image/jpeg 4コマ; sha256:3a73d84201a55a6a8167c491b7a2287ab25a6414b87a5ec67a33780ebc89d4a0 image/jpeg 5コマ; sha256:2e5280566fb5c630ee5425bbde6fddc6c20f6a98a9c80e3dcb6103224810ab22 image/jpeg 6コマ; sha256:9721abec39f07711633077a0195920d18c875a5cdfd45295e383eb87c44b4860 image/jpeg 7コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第二百二十二号
+  structured:
+    system: 法律
+    period:
+      raw: 昭和二十二年
+      gregorian:
+        from: '1947-01-01'
+        to: '1947-12-31'
+    series:
+      state: regular
+    number: '222'
+  evidence:
+  - source: src-kanpo-19471222
+    locator: 1コマ 229頁 法律第二百二十二号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

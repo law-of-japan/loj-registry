@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: d5t8eqk0vj
+label: 昭和十三年法律第十八号民法中改正法律施行期日ノ件（昭和十三年勅令第三百七十二号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19380525
+    locator: 3コマ 勅令欄 勅令第三百七十二號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19380525
+  kind: promulgation
+  title: 官報 第3415号 昭和13年5月25日（国立国会図書館デジタルコレクション pid/2959906）
+  uri: https://dl.ndl.go.jp/pid/2959906/1/3
+  glyphPreservation: preserved
+  fixed: sha256:e2c5571c832e13d58451096bf5230e9ded5e8b6e86f95f743b4b52ac59ec19f0 image/jpeg 3コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 勅令第三百七十二號
+  structured:
+    system: 勅令
+    period:
+      raw: 昭和十三年
+      gregorian:
+        from: '1938-01-01'
+        to: '1938-12-31'
+    series:
+      state: regular
+    number: '372'
+  evidence:
+  - source: src-kanpo-19380525
+    locator: 3コマ 勅令欄 勅令第三百七十二號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

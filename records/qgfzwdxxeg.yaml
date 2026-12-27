@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: qgfzwdxxeg
+label: 民法中改正法律（明治三十五年法律第三十七号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19020405
+    locator: 1コマ 一〇五頁 法律第三十七號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19020405
+  kind: promulgation
+  title: 官報 第5622号 明治35年4月5日（国立国会図書館デジタルコレクション pid/2948925）
+  uri: https://dl.ndl.go.jp/pid/2948925/1/1
+  glyphPreservation: preserved
+  fixed: sha256:d6ed91ea1469e4ffb59d8723362b569d260c3178eb39d9f9dd1db4a443845100 image/jpeg 1コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第三十七號
+  structured:
+    system: 法律
+    period:
+      raw: 明治三十五年
+      gregorian:
+        from: '1902-01-01'
+        to: '1902-12-31'
+    series:
+      state: regular
+    number: '37'
+  evidence:
+  - source: src-kanpo-19020405
+    locator: 1コマ 一〇五頁 法律第三十七號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

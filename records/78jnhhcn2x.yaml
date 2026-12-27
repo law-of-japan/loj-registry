@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: 78jnhhcn2x
+label: 公証人法等の一部を改正する法律（昭和二十四年法律第百四十一号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19490531
+    locator: 30コマ 17頁 法律第百四十一号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19490531
+  kind: promulgation
+  title: 官報 号外第56号 昭和24年5月31日（国立国会図書館デジタルコレクション pid/2963253）
+  uri: https://dl.ndl.go.jp/pid/2963253/1/30
+  glyphPreservation: preserved
+  fixed: sha256:b10c1230c1fd47771f5ffb563375951774e8df14c97d1e8ba84d86b2b3ba6af4 image/jpeg 30コマ; sha256:9d5a68a6ebef5c99dfe310f40c6205e217161ebe1087150e65a581732b1b429a image/jpeg 31コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第百四十一号
+  structured:
+    system: 法律
+    period:
+      raw: 昭和二十四年
+      gregorian:
+        from: '1949-01-01'
+        to: '1949-12-31'
+    series:
+      state: regular
+    number: '141'
+  evidence:
+  - source: src-kanpo-19490531
+    locator: 30コマ 17頁 法律第百四十一号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
