@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: gnts87kecf
+label: 民法中改正法律（大正十五年法律第六十九号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19260424
+    locator: 29コマ 二二頁 法律第六十九號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19260424
+  kind: promulgation
+  title: 官報 号外 大正15年4月24日（国立国会図書館デジタルコレクション pid/2956249）
+  uri: https://dl.ndl.go.jp/pid/2956249/1/29
+  glyphPreservation: preserved
+  fixed: sha256:8752d6ab753f79a5aba57f6c93edb4f1d397519c88bd0fdd289cd132b9b2cc5f image/jpeg 29コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第六十九號
+  structured:
+    system: 法律
+    period:
+      raw: 大正十五年
+      gregorian:
+        from: '1926-01-01'
+        to: '1926-12-31'
+    series:
+      state: regular
+    number: '69'
+  evidence:
+  - source: src-kanpo-19260424
+    locator: 29コマ 二二頁 法律第六十九號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

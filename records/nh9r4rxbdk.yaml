@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: nh9r4rxbdk
+label: 外国人土地法（大正十四年法律第四十二号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19250401
+    locator: 2コマ 二頁 法律第四十二號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19250401
+  kind: promulgation
+  title: 官報 第3780号 大正14年4月1日（国立国会図書館デジタルコレクション pid/2955928）
+  uri: https://dl.ndl.go.jp/pid/2955928/1/2
+  glyphPreservation: preserved
+  fixed: sha256:37562d888920d5724cebf61e3681be83bda698ec7e61fc2a21fa33a2c0419d2b image/jpeg 2コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第四十二號
+  structured:
+    system: 法律
+    period:
+      raw: 大正十四年
+      gregorian:
+        from: '1925-01-01'
+        to: '1925-12-31'
+    series:
+      state: regular
+    number: '42'
+  evidence:
+  - source: src-kanpo-19250401
+    locator: 2コマ 二頁 法律第四十二號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

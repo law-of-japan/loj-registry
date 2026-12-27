@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: 6q71mk6fn9
+label: 検察庁法（昭和二十二年法律第六十一号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19470416
+    locator: 3コマ 二二頁 法律第六十一号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19470416
+  kind: promulgation
+  title: 官報 第6074号 昭和22年4月16日（国立国会図書館デジタルコレクション pid/2962588）
+  uri: https://dl.ndl.go.jp/pid/2962588/1/1
+  glyphPreservation: preserved
+  fixed: sha256:f6e5171635a6a5a7c2c34095996e18495d852780d2aa2264e1fcf2db1344ae75 image/jpeg 1コマ; sha256:846410690d1a579f8617684b25e70acd6f7ed666538f328753a626479a1f1884 image/jpeg 3コマ; sha256:e1e3455095866d1c11ce536b951c4561d519b65dd2f4a866adbe92a5d94f7030 image/jpeg 4コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第六十一号
+  structured:
+    system: 法律
+    period:
+      raw: 昭和二十二年
+      gregorian:
+        from: '1947-01-01'
+        to: '1947-12-31'
+    series:
+      state: regular
+    number: '61'
+  evidence:
+  - source: src-kanpo-19470416
+    locator: 3コマ 二二頁 法律第六十一号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []

@@ -27,7 +27,7 @@ law-of-japanで扱う法令を登録する公開台帳です。法令ごとに1�
 | 天皇の退位等に関する皇室典範特例法（平成二十九年法律第六十三号） | [20170616-law-63](records/20170616-law-63.yaml) | [20170616-law-63](https://github.com/law-of-japan/20170616-law-63) |
 | 国民の祝日に関する法律の一部を改正する法律（平成三十年法律第五十七号） | [20180620-law-57](records/20180620-law-57.yaml) | [20180620-law-57](https://github.com/law-of-japan/20180620-law-57) |
 
-## 登録だけの法令（9件）
+## 登録だけの法令（26件）
 
 本文はまだ収録していません。収録した法令が施行期日の根拠や改正の関係として指すため、またはこれから収録するため、登録しています。
 
@@ -42,6 +42,23 @@ law-of-japanで扱う法令を登録する公開台帳です。法令ごとに1�
 | 総理府設置法の制定等に伴う関係法令の整理等に関する法律（昭和二十四年法律第百三十四号） | [w3w5gbrkab](records/w3w5gbrkab.yaml) |
 | 皇室典範等の一部を改正する法律（令和八年法律第六十六号） | [65rk8fk2p8](records/65rk8fk2p8.yaml) |
 | 大日本帝国憲法（明治二十二年二月十一日公布） | [gexjx765vt](records/gexjx765vt.yaml) |
+| 民法中改正法律（明治三十四年法律第三十六号） | [fssvzyaxg2](records/fssvzyaxg2.yaml) |
+| 民法中改正法律（明治三十五年法律第三十七号） | [qgfzwdxxeg](records/qgfzwdxxeg.yaml) |
+| 外国人土地法（大正十四年法律第四十二号） | [nh9r4rxbdk](records/nh9r4rxbdk.yaml) |
+| 民法中改正法律（大正十五年法律第六十九号） | [gnts87kecf](records/gnts87kecf.yaml) |
+| 民法中改正法律（昭和十三年法律第十八号） | [x90n32mzr7](records/x90n32mzr7.yaml) |
+| 民法中改正法律（昭和十六年法律第二十一号） | [1kvzzb4ns8](records/1kvzzb4ns8.yaml) |
+| 民法中改正法律（昭和十七年法律第七号） | [8r3b1xn1bx](records/8r3b1xn1bx.yaml) |
+| 検察庁法（昭和二十二年法律第六十一号） | [6q71mk6fn9](records/6q71mk6fn9.yaml) |
+| 民法の一部を改正する法律（昭和二十二年法律第二百二十二号） | [fdfwk5x6p7](records/fdfwk5x6p7.yaml) |
+| 裁判所法の一部を改正する等の法律（昭和二十三年法律第二百六十号） | [h1adcm7mcz](records/h1adcm7mcz.yaml) |
+| 民法等の一部を改正する法律（昭和二十四年法律第百十五号） | [06g0f5z2jq](records/06g0f5z2jq.yaml) |
+| 公証人法等の一部を改正する法律（昭和二十四年法律第百四十一号） | [78jnhhcn2x](records/78jnhhcn2x.yaml) |
+| 精神衛生法（昭和二十五年法律第百二十三号） | [wrjkcqbvce](records/wrjkcqbvce.yaml) |
+| 外国人土地法施行期日ノ件（大正十五年勅令第三百三十二号） | [k8np8s0k84](records/k8np8s0k84.yaml) |
+| 大正十五年法律第六十一号民事訴訟法中改正法律外十一件施行期日ノ件（昭和四年勅令第百五号） | [c051bv0nvg](records/c051bv0nvg.yaml) |
+| 昭和十三年法律第十八号民法中改正法律施行期日ノ件（昭和十三年勅令第三百七十二号） | [d5t8eqk0vj](records/d5t8eqk0vj.yaml) |
+| 昭和十七年法律第七号民法中改正法律施行期日ノ件（昭和十七年勅令第九十三号） | [48zgvrd57z](records/48zgvrd57z.yaml) |
 
 ## 台帳の扱い
 

@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: c051bv0nvg
+label: 大正十五年法律第六十一号民事訴訟法中改正法律外十一件施行期日ノ件（昭和四年勅令第百五号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19290503
+    locator: 1コマ 勅令欄 勅令第百五號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19290503
+  kind: promulgation
+  title: 官報 第700号 昭和4年5月3日（国立国会図書館デジタルコレクション pid/2957166）
+  uri: https://dl.ndl.go.jp/pid/2957166/1/1
+  glyphPreservation: preserved
+  fixed: sha256:e22df0c05d4db78d5d695881583c5ff1864bd74ff5431927229471de697da06b image/jpeg 1コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 勅令第百五號
+  structured:
+    system: 勅令
+    period:
+      raw: 昭和四年
+      gregorian:
+        from: '1929-01-01'
+        to: '1929-12-31'
+    series:
+      state: regular
+    number: '105'
+  evidence:
+  - source: src-kanpo-19290503
+    locator: 1コマ 勅令欄 勅令第百五號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
