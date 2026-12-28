@@ -11,6 +11,8 @@ aliases:
     state: confirmed
 identity:
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 法律第十号
   - source: src-goshomei-s48-10
     locator: 1・2画像
   verification:
@@ -22,6 +24,11 @@ sources:
   kind: other
   title: 旧リポジトリ law-of-japan/19480720-law-178
   uri: https://github.com/law-of-japan/19480720-law-178
+- id: src-kanpo-19730412
+  kind: promulgation
+  title: 官報 第13888号 昭和48年4月12日 2頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月28日に印刷）
+  glyphPreservation: preserved
+  fixed: sha256:393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e application/pdf 2頁目
 - id: src-goshomei-s48-10
   kind: promulgation
   title: 国民の祝日に関する法律の一部を改正する法律・御署名原本・昭和四十八年・第二巻・法律第一〇号（国立公文書館 御46243100）
@@ -45,11 +52,12 @@ numbers:
       state: regular
     number: '10'
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 法律第十号
   - source: src-goshomei-s48-10
     locator: 2画像 冒頭
   verification:
-    state: unverified
-    reason: 官報と未照合
+    state: confirmed
   decision: adopted
 externalIds: []
 repository:
