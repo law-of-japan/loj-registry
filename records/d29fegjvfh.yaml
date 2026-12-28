@@ -1,0 +1,51 @@
+schemaVersion: loj-registry/v1alpha1
+id: d29fegjvfh
+label: 元号法（昭和五十四年法律第四十三号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19790612
+    locator: 2頁 法律第四十三号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19790612
+  kind: promulgation
+  title: 官報 第15718号 昭和54年6月12日 2頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月28日に印刷）
+  glyphPreservation: preserved
+  fixed: sha256:393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e application/pdf 3頁目
+- id: src-egov
+  kind: egov
+  title: e-Gov法令検索 元号法（2026年12月28日取得）
+  uri: https://laws.e-gov.go.jp/law/354AC0000000043
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第四十三号
+  structured:
+    system: 法律
+    period:
+      raw: 昭和五十四年
+      gregorian:
+        from: '1979-01-01'
+        to: '1979-12-31'
+    series:
+      state: regular
+    number: '43'
+  evidence:
+  - source: src-kanpo-19790612
+    locator: 2頁 法律第四十三号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds:
+- issuer: egov
+  kind: law
+  value: 354AC0000000043
+  evidence:
+  - source: src-egov
+    locator: 法令ID、法令番号（昭和五十四年法律第四十三号）、題名
+  verification:
+    state: confirmed
