@@ -1,0 +1,52 @@
+schemaVersion: loj-registry/v1alpha1
+id: dce95bjpjm
+label: 教育基本法（平成十八年法律第百二十号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-20061222
+    locator: 13頁 法律第百二十号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-20061222
+  kind: promulgation
+  title: 官報 号外第288号 平成18年12月22日 13頁（内閣府の官報発行サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20061222/20061222g00288/pdf/20061222g002880013.pdf
+  glyphPreservation: preserved
+  fixed: sha256:fe160a5cc53c1f605437761f45f0cab69193cbf310532ca994112bfe26c24d87 application/pdf 13頁
+- id: src-egov
+  kind: egov
+  title: e-Gov法令検索 教育基本法（2026年12月30日取得）
+  uri: https://laws.e-gov.go.jp/law/418AC0000000120
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第百二十号
+  structured:
+    system: 法律
+    period:
+      raw: 平成十八年
+      gregorian:
+        from: '2006-01-01'
+        to: '2006-12-31'
+    series:
+      state: regular
+    number: '120'
+  evidence:
+  - source: src-kanpo-20061222
+    locator: 13頁 法律第百二十号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds:
+- issuer: egov
+  kind: law
+  value: 418AC0000000120
+  evidence:
+  - source: src-egov
+    locator: 法令ID、法令番号（平成十八年法律第百二十号）、題名
+  verification:
+    state: confirmed

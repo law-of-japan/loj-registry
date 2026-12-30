@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: kfyevv8xbz
+label: 教育基本法（昭和二十二年法律第二十五号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19470331
+    locator: 2コマ 210頁5段 法律第二十五号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19470331
+  kind: promulgation
+  title: 官報 第6061号 昭和22年3月31日（国立国会図書館デジタルコレクション pid/2962575）
+  uri: https://dl.ndl.go.jp/pid/2962575/1/2
+  glyphPreservation: preserved
+  fixed: sha256:cdf27e13a8f918d3d820a642ab203662d41be4ca160fc347ac4fce8ee58ce0ee image/jpeg 2コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第二十五号
+  structured:
+    system: 法律
+    period:
+      raw: 昭和二十二年
+      gregorian:
+        from: '1947-01-01'
+        to: '1947-12-31'
+    series:
+      state: regular
+    number: '25'
+  evidence:
+  - source: src-kanpo-19470331
+    locator: 2コマ 210頁5段 法律第二十五号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
