@@ -1,0 +1,52 @@
+schemaVersion: loj-registry/v1alpha1
+id: 5gy7yv1btg
+label: 天皇の即位の日及び即位礼正殿の儀の行われる日を休日とする法律（平成三十年法律第九十九号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-20181214
+    locator: 64頁 法律第九十九号
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-20181214
+  kind: promulgation
+  title: 官報 号外第276号 平成30年12月14日 64頁（内閣府の官報発行サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20181214/20181214g00276/pdf/20181214g002760064.pdf
+  glyphPreservation: preserved
+  fixed: sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67 application/pdf
+- id: src-egov
+  kind: egov
+  title: e-Gov法令検索 天皇の即位の日及び即位礼正殿の儀の行われる日を休日とする法律（2026年12月30日取得）
+  uri: https://laws.e-gov.go.jp/law/430AC0000000099
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第九十九号
+  structured:
+    system: 法律
+    period:
+      raw: 平成三十年
+      gregorian:
+        from: '2018-01-01'
+        to: '2018-12-31'
+    series:
+      state: regular
+    number: '99'
+  evidence:
+  - source: src-kanpo-20181214
+    locator: 64頁 法律第九十九号
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds:
+- issuer: egov
+  kind: law
+  value: 430AC0000000099
+  evidence:
+  - source: src-egov
+    locator: 法令ID、法令番号（平成三十年法律第九十九号）、題名
+  verification:
+    state: confirmed
