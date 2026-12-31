@@ -9,7 +9,10 @@ identity:
   verification:
     state: confirmed
 collection:
-  state: notCollected
+  state: collected
+repository:
+  location: github.com/law-of-japan/dce95bjpjm
+  canonicalBranch: main
 sources:
 - id: src-kanpo-20061222
   kind: promulgation
