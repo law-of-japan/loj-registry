@@ -32,7 +32,7 @@ law-of-japanで扱う法令を登録する公開台帳です。法令ごとに1�
 | 教育基本法（昭和二十二年法律第二十五号） | [kfyevv8xbz](records/kfyevv8xbz.yaml) | [kfyevv8xbz](https://github.com/law-of-japan/kfyevv8xbz) |
 | 教育基本法（平成十八年法律第百二十号） | [dce95bjpjm](records/dce95bjpjm.yaml) | [dce95bjpjm](https://github.com/law-of-japan/dce95bjpjm) |
 
-## 登録だけの法令（26件）
+## 登録だけの法令（29件）
 
 本文はまだ収録していません。収録した法令が施行期日の根拠や改正の関係として指すため、またはこれから収録するため、登録しています。
 
@@ -40,6 +40,9 @@ law-of-japanで扱う法令を登録する公開台帳です。法令ごとに1�
 |---|---|
 | 刑法治罪法施行期日ノ件（明治十四年太政官布告第三十六号） | [x0mhdt3hef](records/x0mhdt3hef.yaml) |
 | 民法、法例、戸籍法及競売法施行期日ノ件（明治三十一年勅令第百二十三号） | [qb53g6p458](records/qb53g6p458.yaml) |
+| 民法施行法（明治三十一年法律第十一号） | [5c04s3scdc](records/5c04s3scdc.yaml) |
+| 刑法（明治四十年法律第四十五号） | [bt65hvngjh](records/bt65hvngjh.yaml) |
+| 刑法施行期日ノ件（明治四十一年勅令第百六十三号） | [p2g9fcr73n](records/p2g9fcr73n.yaml) |
 | 労働省設置法の施行期日を定める政令（昭和二十二年政令第百六十九号） | [89d498yftm](records/89d498yftm.yaml) |
 | 鉱山保安法の施行に関する政令（昭和二十四年政令第二百九十三号） | [eekjt6vwkv](records/eekjt6vwkv.yaml) |
 | 労働省設置法（昭和二十四年法律第百六十二号） | [ex0typ1a26](records/ex0typ1a26.yaml) |

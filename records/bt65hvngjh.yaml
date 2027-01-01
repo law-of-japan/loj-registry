@@ -1,0 +1,52 @@
+schemaVersion: loj-registry/v1alpha1
+id: bt65hvngjh
+label: 刑法（明治四十年法律第四十五号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19070424
+    locator: 1コマ 七〇七頁 法律第四十五號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19070424
+  kind: promulgation
+  title: 官報 第7142号 明治40年4月24日（国立国会図書館デジタルコレクション pid/2950488）
+  uri: https://dl.ndl.go.jp/pid/2950488/1/1
+  glyphPreservation: preserved
+  fixed: sha256:deb105de8a23845a359fd49dc84eec5884b3a7d9375ade236bbea32af816a58d image/jpeg 1コマ
+- id: src-egov
+  kind: egov
+  title: e-Gov法令検索 刑法（2027年1月1日取得）
+  uri: https://laws.e-gov.go.jp/law/140AC0000000045
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第四十五號
+  structured:
+    system: 法律
+    period:
+      raw: 明治四十年
+      gregorian:
+        from: '1907-01-01'
+        to: '1907-12-31'
+    series:
+      state: regular
+    number: '45'
+  evidence:
+  - source: src-kanpo-19070424
+    locator: 1コマ 七〇七頁 法律第四十五號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds:
+- issuer: egov
+  kind: law
+  value: 140AC0000000045
+  evidence:
+  - source: src-egov
+    locator: 法令ID、法令番号（明治四十年法律第四十五号）、題名
+  verification:
+    state: confirmed

@@ -1,0 +1,40 @@
+schemaVersion: loj-registry/v1alpha1
+id: p2g9fcr73n
+label: 刑法施行期日ノ件（明治四十一年勅令第百六十三号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-19080629
+    locator: 1コマ 七一七頁 勅令欄 公布文・勅令第百六十三號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-19080629
+  kind: promulgation
+  title: 官報 第7501号 明治41年6月29日（国立国会図書館デジタルコレクション pid/2950848）
+  uri: https://dl.ndl.go.jp/pid/2950848/1/1
+  glyphPreservation: preserved
+  fixed: sha256:db9e14e16126d94f9ac898d0e3c9cdeb3940812d83dbe8bb3b8d33f4b2969161 image/jpeg 1コマ
+numbers:
+- id: n1
+  state: exists
+  raw: 勅令第百六十三號
+  structured:
+    system: 勅令
+    period:
+      raw: 明治四十一年
+      gregorian:
+        from: '1908-01-01'
+        to: '1908-12-31'
+    series:
+      state: regular
+    number: '163'
+  evidence:
+  - source: src-kanpo-19080629
+    locator: 1コマ 七一七頁 勅令欄 公布文・勅令第百六十三號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds: []
