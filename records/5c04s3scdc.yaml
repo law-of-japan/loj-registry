@@ -1,0 +1,52 @@
+schemaVersion: loj-registry/v1alpha1
+id: 5c04s3scdc
+label: 民法施行法（明治三十一年法律第十一号）
+status: active
+identity:
+  evidence:
+  - source: src-kanpo-18980621
+    locator: 22コマ 二四頁 法律第十一號
+  verification:
+    state: confirmed
+collection:
+  state: notCollected
+sources:
+- id: src-kanpo-18980621
+  kind: promulgation
+  title: 官報 号外 明治31年6月21日（国立国会図書館デジタルコレクション pid/2947780）
+  uri: https://dl.ndl.go.jp/pid/2947780/1/22
+  glyphPreservation: preserved
+  fixed: sha256:534dc10e4a05c9ea70c5421500a55051efd9eb4779ab77e25f7d6a140e42d048 image/jpeg 22コマ
+- id: src-egov
+  kind: egov
+  title: e-Gov法令検索 民法施行法（2027年1月1日取得）
+  uri: https://laws.e-gov.go.jp/law/131AC0000000011
+numbers:
+- id: n1
+  state: exists
+  raw: 法律第十一號
+  structured:
+    system: 法律
+    period:
+      raw: 明治三十一年
+      gregorian:
+        from: '1898-01-01'
+        to: '1898-12-31'
+    series:
+      state: regular
+    number: '11'
+  evidence:
+  - source: src-kanpo-18980621
+    locator: 22コマ 二四頁 法律第十一號
+  verification:
+    state: confirmed
+  decision: adopted
+externalIds:
+- issuer: egov
+  kind: law
+  value: 131AC0000000011
+  evidence:
+  - source: src-egov
+    locator: 法令ID、法令番号（明治三十一年法律第十一号）、題名
+  verification:
+    state: confirmed
